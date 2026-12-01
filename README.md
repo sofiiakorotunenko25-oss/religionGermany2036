@@ -1,5 +1,11 @@
 # Religion in Germany, 2036
-A cohort replacement forecast of believing, belonging and practice. The interactive website uses aggregate results only. Open `docs/index.html` locally, or enable GitHub Pages under Settings → Pages → Deploy from a branch → main → /docs.
+A cohort replacement forecast of believing, belonging and practice in Germany in 2036.
+
+## Interactive research website
+
+[Open the interactive website](https://sofiiakorotunenko25-oss.github.io/religionGermany2036/)
+
+The website presents historical trends, cohort-level forecasts with uncertainty ranges, model validation and an interactive scenario calculator.
 
 ## Reproducibility
 `analysis.ipynb` has a public verification mode (uses supplied aggregate parameters and results) and a private full rebuild mode (requires original data, Linux/macOS with Bash, GCC and Python). Install `pip install -r requirements.txt` and run Jupyter from this directory. Follow `data/README.md` for private inputs. Run notebook cells in order; set `FULL_REBUILD = True` to regenerate historical summaries, model parameters, holdout results and forecast. The decoder targets the supplied little-endian compressed SAV versions, not arbitrary SAV files. Temporary decoder files are written to `/tmp`; do not run multiple rebuilds concurrently. The raw-data scripts generate a local respondent-level CSV inside ignored `data/`; never publish it.
