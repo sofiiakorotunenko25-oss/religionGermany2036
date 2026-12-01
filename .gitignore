@@ -1,0 +1,7 @@
+/data/*
+!/data/README.md
+.ipynb_checkpoints/
+__pycache__/
+*.sav
+*.zip
+*germany_train_1997_2013.csv
