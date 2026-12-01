@@ -1,0 +1,2 @@
+# Private inputs (do not commit)
+Download the official WVS Trend File 1981–2022 v4.1 SPSS ZIP (F00011409...), EVS Trend File ZA7503 v3.0.0 SPSS ZIP (ZA7503_v3...), numeric WVS Germany 1997 ZIP (F00017490...), and Destatis table 12421-0002 German CSV ZIP (12421-0002_de.zip). Keep the original names and put them here. The EVS/WVS terms prohibit redistribution of microdata. Sources: https://www.worldvaluessurvey.org/WVSEVStrend.jsp ; https://doi.org/10.4232/1.14021 ; https://genesis.destatis.de/datenbank/online/table/12421-0002 .
