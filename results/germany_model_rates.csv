@@ -1,0 +1,55 @@
+spec,indicator,cohort,p,method
+without_2006,believing,1940-1949,0.7111388440509955,observed cohort pooled
+without_2006,believing,1950-1959,0.6118283931574692,observed cohort pooled
+without_2006,believing,1960-1969,0.6259059017461857,observed cohort pooled
+without_2006,believing,1970-1979,0.6049605748955711,observed cohort pooled
+without_2006,believing,1980-1989,0.5329861725144692,observed cohort pooled
+without_2006,believing,1990-1999,0.5678202156908303,observed cohort pooled
+without_2006,believing,Before 1940,0.7939114654956008,observed cohort pooled
+without_2006,believing,2000-2009,0.5391080502482011,pooled birth year >=1980 assumption
+without_2006,believing,2010-2019,0.5391080502482011,pooled birth year >=1980 assumption
+without_2006,belonging,1940-1949,0.7180827923623624,observed cohort pooled
+without_2006,belonging,1950-1959,0.6596429907228223,observed cohort pooled
+without_2006,belonging,1960-1969,0.6679487894386785,observed cohort pooled
+without_2006,belonging,1970-1979,0.712483141576182,observed cohort pooled
+without_2006,belonging,1980-1989,0.7150389993634224,observed cohort pooled
+without_2006,belonging,1990-1999,0.7008563228838935,observed cohort pooled
+without_2006,belonging,Before 1940,0.8125696107437542,observed cohort pooled
+without_2006,belonging,2000-2009,0.7125935296701422,pooled birth year >=1980 assumption
+without_2006,belonging,2010-2019,0.7125935296701422,pooled birth year >=1980 assumption
+without_2006,practice,1940-1949,0.27434665984430073,observed cohort pooled
+without_2006,practice,1950-1959,0.19925214181344603,observed cohort pooled
+without_2006,practice,1960-1969,0.20123183346119008,observed cohort pooled
+without_2006,practice,1970-1979,0.16765733151155804,observed cohort pooled
+without_2006,practice,1980-1989,0.11931911864198369,observed cohort pooled
+without_2006,practice,1990-1999,0.1734805979394354,observed cohort pooled
+without_2006,practice,Before 1940,0.37776220379599623,observed cohort pooled
+without_2006,practice,2000-2009,0.12866662686025496,pooled birth year >=1980 assumption
+without_2006,practice,2010-2019,0.12866662686025496,pooled birth year >=1980 assumption
+with_2006,believing,1940-1949,0.6940793786836517,observed cohort pooled
+with_2006,believing,1950-1959,0.6052956301837036,observed cohort pooled
+with_2006,believing,1960-1969,0.6202118253560666,observed cohort pooled
+with_2006,believing,1970-1979,0.5936477883026204,observed cohort pooled
+with_2006,believing,1980-1989,0.5344217568718386,observed cohort pooled
+with_2006,believing,1990-1999,0.5678202156908303,observed cohort pooled
+with_2006,believing,Before 1940,0.7715999885927147,observed cohort pooled
+with_2006,believing,2000-2009,0.5389256012295897,pooled birth year >=1980 assumption
+with_2006,believing,2010-2019,0.5389256012295897,pooled birth year >=1980 assumption
+with_2006,belonging,1940-1949,0.6915549982722223,observed cohort pooled
+with_2006,belonging,1950-1959,0.6407693356419114,observed cohort pooled
+with_2006,belonging,1960-1969,0.646315113009587,observed cohort pooled
+with_2006,belonging,1970-1979,0.6756185049518776,observed cohort pooled
+with_2006,belonging,1980-1989,0.6669535336235438,observed cohort pooled
+with_2006,belonging,1990-1999,0.7008563228838935,observed cohort pooled
+with_2006,belonging,Before 1940,0.7856044632226545,observed cohort pooled
+with_2006,belonging,2000-2009,0.6714793465229875,pooled birth year >=1980 assumption
+with_2006,belonging,2010-2019,0.6714793465229875,pooled birth year >=1980 assumption
+with_2006,practice,1940-1949,0.2624819556647308,observed cohort pooled
+with_2006,practice,1950-1959,0.20504452851568525,observed cohort pooled
+with_2006,practice,1960-1969,0.19197484417632737,observed cohort pooled
+with_2006,practice,1970-1979,0.15738159108563737,observed cohort pooled
+with_2006,practice,1980-1989,0.12295951431847785,observed cohort pooled
+with_2006,practice,1990-1999,0.1734805979394354,observed cohort pooled
+with_2006,practice,Before 1940,0.35761226009919517,observed cohort pooled
+with_2006,practice,2000-2009,0.1297134363590342,pooled birth year >=1980 assumption
+with_2006,practice,2010-2019,0.1297134363590342,pooled birth year >=1980 assumption
