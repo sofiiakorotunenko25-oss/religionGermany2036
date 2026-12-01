@@ -8,7 +8,7 @@ I think that in 2036, there will still be a noticeable difference between the re
 
 **Practice.** Therefore, church congregations will shrink, and regular attendance will probably decrease, while occasional participation during religious holidays may remain more widespread.
 
-![Map 1](forecast_assets/media/map1.png)
-![Map 2](forecast_assets/media/map2.png)
+![Map 1](map1.png)
+![Map 2](map2.png)
 
 Map 1. Non-religious population according to the 2011 census: the darker the regions, the less religious they are. Map 2. Majority religion according to the 2022 census: pink — protestants, yellow — catholic, green — unaffiliated. [Source](https://en.wikipedia.org/wiki/Irreligion_in_Germany).
